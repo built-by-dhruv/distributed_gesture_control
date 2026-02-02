@@ -1,0 +1,6 @@
+# Gesture Recognition Client Requirements (Windows)
+# Install with: uv pip install -r requirements-client.txt
+
+# Core dependencies
+opencv-python==4.10.0.84
+numpy==1.26.4
